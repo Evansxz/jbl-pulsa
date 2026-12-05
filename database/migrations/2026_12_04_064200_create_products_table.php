@@ -13,7 +13,7 @@ return new class extends Migration
 
             $table->foreignId('category_id')
                 ->constrained('categories')
-                ->restrictedOnDelete()
+                ->restrictOnDelete()
                 ->cascadeOnUpdate();
 
             $table->foreignId('operator_id')
